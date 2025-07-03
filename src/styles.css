@@ -1,0 +1,43 @@
+:root {
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  color: #102a43;
+  background: linear-gradient(180deg, #f0f4f8 0%, #d9e2ec 100%);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.column {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.empty {
+  color: #627d98;
+  font-size: 0.9rem;
+}
+
+.card {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
