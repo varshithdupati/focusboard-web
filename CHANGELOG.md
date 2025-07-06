@@ -1,0 +1,14 @@
+# Changelog
+
+## 2025-07-14
+- Polished docs and changelog formatting for portfolio readability.
+
+## 2025-07-11
+- Added empty-state handling in board columns.
+- Expanded tests for state synchronization.
+
+## 2025-07-05
+- Added CI checks and comprehensive README.
+
+## 2025-07-02
+- Initial React/Vite scaffold and board interactions.
