@@ -13,3 +13,4 @@
 ## 2025-07-02
 - Initial React/Vite scaffold and board interactions.
 - refactor: simplify board state derivation logic (day 7)
+- test: expand frontend behavior assertions (day 8)
