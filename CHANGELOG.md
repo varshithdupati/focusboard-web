@@ -18,3 +18,4 @@
 - chore: tidy project maintenance notes (day 10)
 - feat: polish board interaction details (day 11)
 - fix: improve UI state transition feedback (day 12)
+- refactor: simplify board state derivation logic (day 13)
