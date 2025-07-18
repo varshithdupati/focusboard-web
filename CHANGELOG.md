@@ -23,3 +23,4 @@
 - docs: clarify demo workflow instructions (day 15)
 - chore: tidy project maintenance notes (day 16)
 - feat: polish board interaction details (day 17)
+- fix: improve UI state transition feedback (day 18)
