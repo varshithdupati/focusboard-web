@@ -25,3 +25,4 @@
 - feat: polish board interaction details (day 17)
 - fix: improve UI state transition feedback (day 18)
 - refactor: simplify board state derivation logic (day 19)
+- test: expand frontend behavior assertions (day 20)
