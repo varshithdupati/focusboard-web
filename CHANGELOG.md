@@ -32,3 +32,4 @@
 - fix: improve UI state transition feedback (day 24)
 - refactor: simplify board state derivation logic (day 25)
 - test: expand frontend behavior assertions (day 26)
+- docs: clarify demo workflow instructions (day 27)
