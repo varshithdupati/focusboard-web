@@ -34,3 +34,4 @@
 - test: expand frontend behavior assertions (day 26)
 - docs: clarify demo workflow instructions (day 27)
 - chore: tidy project maintenance notes (day 28)
+- feat: polish board interaction details (day 29)
