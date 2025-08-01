@@ -1,4 +1,4 @@
-# FocusBoard Web (July 2025)
+# FocusBoard Web
 
 Frontend showcase: a responsive planning board with clean component boundaries, tests, linting, and CI.
 
